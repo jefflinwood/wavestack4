@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pt
+*.pth
+*.log
+logs/
+data/
+.env
+.venv
+.uv/
+.DS_Store
+experiments/checkpoints/
