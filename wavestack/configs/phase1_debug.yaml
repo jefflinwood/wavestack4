@@ -1,0 +1,20 @@
+run_name: "debug_local"
+
+vocab_size: 50257
+trig_dim: 64
+poly_dim: 64
+wave_dim: 96
+num_layers: 3
+max_seq_len: 512
+mixing_freq: 1
+dropout: 0.1
+
+batch_size: 4
+gradient_accumulation: 1
+learning_rate: 0.0005
+warmup_steps: 200
+total_steps: 500
+weight_decay: 0.1
+gradient_clip: 1.0
+
+dataset: "fineweb-edu"

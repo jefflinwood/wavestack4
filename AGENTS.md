@@ -24,5 +24,8 @@ Add unit tests under `tests/` mirroring the module tree (e.g., `tests/models/tes
 ## Commit & Pull Request Guidelines
 Commits follow the imperative mood (`Add polynomial lane gating`) and should group by feature or fix. Reference configs or experiments in the body when relevant (`Experiments: experiments/logs/phase2_lr_sweep`). Pull requests need: summary, validation evidence (loss curves, tensorboard screenshot, or command transcript), linked issue, and regression risks. Include reproduction steps (`python training/train.py --config configs/phase2.yaml --max_steps 5000`) plus any follow-up todos.
 
+## Experiment Tracking
+Every training/eval run must be appended to `EXPERIMENTS.md` with date, config path, command, hardware, and outcome so we can trace regressions. Use the existing template (e.g., `phase1_debug`) and include key metrics or anomalies (OOMs, lane collapse) plus links to logs/checkpoints if stored externally.
+
 ## Security & Configuration Tips
 Never commit datasets, checkpoints, or secrets—use environment variables via `.env` and document required keys in `README.md`. Validate GPU availability with `python -c "import torch; print(torch.cuda.is_available())"` before running large jobs, and keep machine-specific configs (paths, job scripts) out of version control.
